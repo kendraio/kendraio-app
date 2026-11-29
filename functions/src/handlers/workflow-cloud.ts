@@ -1,4 +1,4 @@
-import {validateToken} from '../utils/validate-token';
+import { validateToken } from '../utils/validate-token';
 import * as admin from 'firebase-admin';
 import { userHash } from '../utils/get-hash';
 
